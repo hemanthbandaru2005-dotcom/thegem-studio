@@ -1,0 +1,188 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Read The Art of Portraiture: Golden Textures article by TheGem Studio.">
+    <title>The Art of Portraiture: Golden Textures — THE GEM Photography Studio</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,500;0,600;0,700;1,400;1,500&family=Montserrat:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="index.css">
+    <style>
+        .article-container {
+            max-width: 900px;
+            margin: 0 auto;
+            padding: 0 20px;
+        }
+        .article-hero {
+            width: 100%;
+            height: 500px;
+            object-fit: cover;
+            border-radius: 8px;
+            margin-bottom: 40px;
+            box-shadow: 0 15px 30px rgba(0,0,0,0.3);
+            border: 1px solid rgba(255,255,255,0.05);
+        }
+        .article-meta {
+            font-size: 11px;
+            letter-spacing: 2px;
+            color: var(--color-gold);
+            font-weight: 600;
+            text-transform: uppercase;
+            margin-bottom: 15px;
+        }
+        .article-title {
+            font-family: var(--font-heading);
+            font-size: 42px;
+            color: var(--color-pure-white);
+            line-height: 1.2;
+            margin-bottom: 30px;
+            letter-spacing: 1px;
+        }
+        .article-content {
+            font-size: 15px;
+            line-height: 2;
+            color: var(--color-light);
+            margin-bottom: 50px;
+        }
+        .article-content p {
+            margin-bottom: 25px;
+        }
+        .article-quote {
+            font-family: var(--font-heading);
+            font-size: 22px;
+            font-style: italic;
+            color: var(--color-gold-light);
+            border-left: 3px solid var(--color-gold);
+            padding-left: 30px;
+            margin: 40px 0;
+            line-height: 1.6;
+        }
+        .back-btn {
+            display: inline-block;
+            font-size: 11px;
+            font-weight: 600;
+            letter-spacing: 2px;
+            color: var(--color-gold);
+            text-transform: uppercase;
+            margin-bottom: 60px;
+            transition: color var(--transition-fast);
+        }
+        .back-btn:hover {
+            color: var(--color-pure-white);
+        }
+    </style>
+</head>
+<body class="multipage-body">
+
+    <!-- ============ NAVIGATION ============ -->
+    <nav id="main-nav" class="navbar scrolled">
+        <div class="nav-container">
+            <div class="nav-links-left">
+                <a href="portfolio.html" class="nav-link" id="nav-portfolio">PORTFOLIO</a>
+                <a href="specs.html" class="nav-link" id="nav-specs">SPECS</a>
+            </div>
+            <div class="nav-logo" id="nav-logo">
+                <a href="index.html" class="logo-link">
+                    <span class="logo-text">THE</span>
+                    <img src="assets/images/logo.png" alt="TheGem Logo" class="logo-img">
+                    <span class="logo-text">GEM</span>
+                </a>
+            </div>
+            <div class="nav-links-right">
+                <a href="services.html" class="nav-link" id="nav-services">SERVICES</a>
+                <a href="journals.html" class="nav-link active" id="nav-journals">JOURNALS</a>
+                <a href="contact.html" class="nav-link" id="nav-contact">CONTACT</a>
+                <div class="nav-icons">
+                    <button class="nav-icon-btn hamburger" id="nav-hamburger" aria-label="Menu">
+                        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M3 12h18M3 6h18M3 18h18"/></svg>
+                    </button>
+                </div>
+            </div>
+        </div>
+        <!-- Mobile Menu -->
+        <div class="mobile-menu" id="mobile-menu">
+            <a href="portfolio.html" class="mobile-link">PORTFOLIO</a>
+            <a href="specs.html" class="mobile-link">SPECS</a>
+            <a href="services.html" class="mobile-link">SERVICES</a>
+            <a href="journals.html" class="mobile-link">JOURNALS</a>
+            <a href="contact.html" class="mobile-link">CONTACT</a>
+        </div>
+    </nav>
+
+    <!-- ============ JOURNAL DETAIL CONTENT ============ -->
+    <main class="page-content-padding" style="padding-top: 140px;">
+        <div class="article-container">
+            <a href="journals.html" class="back-btn">&larr; Back to Journals</a>
+            
+            <div class="article-meta">BY THEGEM STUDIO / MAY 15, 2026 / PORTRAIT</div>
+            <h1 class="article-title">The Art of Portraiture: Golden Textures</h1>
+            
+            <img src="assets/images/portfolio-1.png" class="article-hero" alt="The Art of Portraiture: Golden Textures">
+            
+            <div class="article-content">
+                <p>Fine-art portraiture is an exploration of the human form as canvas. In this conceptual series, we collaborated with makeup artists and digital stylists to explore the reflection of metallic pigments under high-power strobe configurations.</p>
+                
+                <div class="article-quote">
+                    “A portrait is not made in the camera but on either side of it.”
+                </div>
+                
+                <p>The core challenge of shooting metallic textures is maintaining details in highly reflective skin areas without blowing out details into pure white. We solved this by using a large octabox modifer as our main light source, which provides a wrap-around soft light, and balanced it with a warm reflector on the opposite side to cast golden fill highlights.</p>
+                
+                <p>Captured on Hasselblad's medium format systems, the dynamic range allowed us to cleanly resolve details in both the black makeup paints and the shimmering gold textures. The final images explore the depth, shadow, and beautiful details of the human skin, creating a striking fine-art piece.</p>
+            </div>
+            
+            <a href="journals.html" class="back-btn" style="margin-bottom: 100px;">&larr; Back to Journals</a>
+        </div>
+    </main>
+
+    <!-- ============ FOOTER ============ -->
+    <footer id="footer" class="footer">
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-col" id="footer-about">
+                    <div class="footer-logo">
+                        <span class="logo-text">THE</span>
+                        <img src="assets/images/logo.png" alt="TheGem Logo" class="logo-img-sm">
+                        <span class="logo-text">GEM</span>
+                    </div>
+                    <p class="footer-desc">We combine photography and digital art to create stunning visual experiences that capture the essence of every moment.</p>
+                </div>
+                <div class="footer-col" id="footer-services">
+                    <h4 class="footer-heading">Services</h4>
+                    <ul class="footer-links">
+                        <li><a href="services.html">Commercial Photography</a></li>
+                        <li><a href="services.html">Wedding Photography</a></li>
+                        <li><a href="services.html">Portrait Photography</a></li>
+                        <li><a href="services.html">Product/Art Photography</a></li>
+                    </ul>
+                </div>
+                <div class="footer-col" id="footer-quick-links">
+                    <h4 class="footer-heading">Quick Links</h4>
+                    <ul class="footer-links">
+                        <li><a href="index.html">Home</a></li>
+                        <li><a href="portfolio.html">Portfolio</a></li>
+                        <li><a href="contact.html">Contact</a></li>
+                    </ul>
+                </div>
+                <div class="footer-col" id="footer-newsletter">
+                    <h4 class="footer-heading">Newsletter</h4>
+                    <p class="footer-desc">Subscribe for behind-the-scenes content and photography tips.</p>
+                    <form class="newsletter-form" id="newsletter-form">
+                        <input type="email" id="newsletter-email" placeholder="Your email address" required>
+                        <button type="submit" id="newsletter-submit" aria-label="Subscribe">
+                            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="22" y1="2" x2="11" y2="13"/><polygon points="22 2 15 22 11 13 2 9 22 2"/></svg>
+                        </button>
+                    </form>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2026 TheGem Photography Studio. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="main.js"></script>
+</body>
+</html>
